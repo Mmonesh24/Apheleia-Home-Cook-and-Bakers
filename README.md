@@ -1,4 +1,4 @@
-# Apheleia • Saffron & Crumb
+# Apheleia • 
 
 ## Open the finished demo
 
